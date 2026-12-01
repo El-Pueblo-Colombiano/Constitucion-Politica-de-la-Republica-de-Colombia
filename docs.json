@@ -3875,5 +3875,31 @@
         }
       ]
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/capitulo-1-de-los-derechos-fundamentales/articulo-11",
+      "destination": "/titulo_ii/capitulo_1/articulo_11"
+    },
+    {
+      "source": "/titulo_vii/capitulo_1/articulos_188_189",
+      "destination": "/titulo_vii/capitulo_1/articulos_188_199"
+    },
+    {
+      "source": "/titulo_vii/capitulo_2/articulo_196",
+      "destination": "/titulo_vii/capitulo_1/articulo_196"
+    },
+    {
+      "source": "/titulo_vi/capitulo_3/articulo_338",
+      "destination": "/titulo_xii/capitulo_1/articulo_338"
+    },
+    {
+      "source": "/titulo_ii/capitulo_1/articulos_1-10",
+      "destination": "/titulo_i/articulos_1_10"
+    },
+    {
+      "source": "/instrumentos_internacionales/onu/estatuto_roma/parte_iv/articulo_26",
+      "destination": "/instrumentos_internacionales/onu/estatuto_roma/parte_iii/articulo_26"
+    }
+  ]
 }
