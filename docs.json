@@ -32,7 +32,7 @@
                 "icon": "book",
                 "groups": [
                   {
-                    "group": "Preambulo",
+                    "group": "Preámbulo",
                     "pages": [
                       "PREAMBULO"
                     ]
@@ -177,7 +177,7 @@
                     "group": "Título III - De los Habitantes y del Territorio",
                     "pages": [
                       {
-                        "group": "Capítulo 1 - De la Nacionalidad.",
+                        "group": "Capítulo 1 - De la Nacionalidad",
                         "pages": [
                           "titulo_iii/capitulo_1/articulo_96",
                           "titulo_iii/capitulo_1/articulo_97",
